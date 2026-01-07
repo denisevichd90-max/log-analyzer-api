@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  log-analyzer:
+    build: .
+    container_name: log-analyzer
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs.json:/app/data/logs.json
+      - ./data:/app/data
+    environment:
+      - API_KEY=${API_KEY:-change-me-in-production}
+      - RATE_LIMIT_PER_MINUTE=${RATE_LIMIT_PER_MINUTE:-100}
+      - INCIDENT_TIME_WINDOW_SECONDS=${INCIDENT_TIME_WINDOW_SECONDS:-60}
+      - INCIDENT_ERROR_THRESHOLD=${INCIDENT_ERROR_THRESHOLD:-3}
+      - LOG_FILE=/app/data/logs.json
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+
+
