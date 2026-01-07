@@ -229,9 +229,10 @@ client.send_log("ERROR", "auth-service", "Login failed")
 
 ## 🤝 Поддержка
 
-- 📧 Email: support@example.com
+- 📧 Email: denisevichd90@gmail.com
+- 💬 Telegram: [@gangflow1](https://t.me/gangflow1)
 - 📖 Документация: `/docs`
-- 🐛 Issues: [GitHub Issues](https://github.com/yourrepo/issues)
+- 🐛 Issues: [GitHub Issues](https://github.com/denisevichd90-max/log-analyzer-api/issues)
 
 ---
 
@@ -253,9 +254,8 @@ client.send_log("ERROR", "auth-service", "Login failed")
 ### Как купить:
 
 **Свяжитесь со мной:**
-- 📧 Email: [укажите ваш email]
-- 💬 Telegram: [укажите ваш Telegram]
-- 🌐 Website: [укажите ваш сайт, если есть]
+- 📧 Email: denisevichd90@gmail.com
+- 💬 Telegram: [@gangflow1](https://t.me/gangflow1)
 
 **Способы оплаты:**
 - 💰 Криптовалюта (Bitcoin, USDT, Ethereum)
@@ -280,6 +280,10 @@ client.send_log("ERROR", "auth-service", "Login failed")
 ## 👨‍💻 Автор
 
 Разработано с ❤️ для эффективного мониторинга и анализа логов.
+
+**Контакты:**
+- 📧 Email: denisevichd90@gmail.com
+- 💬 Telegram: [@gangflow1](https://t.me/gangflow1)
 
 ---
 
