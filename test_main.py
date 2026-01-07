@@ -11,7 +11,9 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, MagicMock
 
 # Импортируем приложение
-from main import app, settings, LOG_FILE, read_logs_from_file, write_log_to_file
+from app.main import app
+from app.config import settings
+from app.storage import LOG_FILE, read_logs_from_file, write_log_to_file
 
 # Тестовый клиент
 client = TestClient(app)

@@ -7,6 +7,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Копирование приложения
+COPY app/ ./app/
 COPY main.py .
 
 # Создание директории для логов
